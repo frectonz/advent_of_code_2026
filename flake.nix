@@ -57,6 +57,8 @@
 
             languages.nix.auto-format = true;
             languages.nix.formatter.command = pkgs.lib.getExe pkgs.nixfmt;
+
+            settings.theme = "ayu_light";
           };
         in
         {
