@@ -1,5 +1,24 @@
 {
   "nodes": {
+    "helix-extras": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1790602355,
+        "narHash": "sha256-FGZxJcnyT3qhiqb6OOdFXJtZHpRR5JJGRXVfxL/nibc=",
+        "rev": "6fe962c304480e09c0d5703bdc9a456cd5528ea2",
+        "revCount": 1,
+        "type": "tarball",
+        "url": "https://api.flakehub.com/f/pinned/frectonz/helix-extras/0.0.1/01a0e83c-a031-7fc2-bc29-222f85aa5ff6/source.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://flakehub.com/f/frectonz/helix-extras/%2A"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1796840808,
@@ -16,6 +35,7 @@
     },
     "root": {
       "inputs": {
+        "helix-extras": "helix-extras",
         "nixpkgs": "nixpkgs",
         "rust-overlay": "rust-overlay"
       }
