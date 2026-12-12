@@ -23,9 +23,7 @@ fn solution(input: &str) -> u32 {
 
     counts.sort_by_key(|(_, val)| *val);
 
-    let result = &&counts[0..3].iter().map(|(key, _)| *key).product::<u32>();
-
-    **result
+    counts[0..3].iter().map(|(key, _)| *key).product::<u32>()
 }
 
 #[cfg(test)]
